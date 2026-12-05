@@ -1,21 +1,22 @@
-# 진태형 | 자동화 엔지니어 포트폴리오
+# Jin Taehyeong | Automation Engineering Portfolio
 
-PLC·HMI 제어, 자동화 설비 유지보수, 협동로봇 통합 경험을 소개하는 포트폴리오입니다.
+This portfolio showcases my experience in PLC and HMI control, automated equipment maintenance, and collaborative robot integration.
 
-**[포트폴리오 웹사이트 열기](https://fastvenom.github.io/my-portfolio/)**
+**[View the Portfolio Website](https://fastvenom.github.io/my-portfolio/)**
 
-# 프로젝트
+# Projects
 
-| 프로젝트 | 담당 업무 |
-| PLC/HMI 장애 분석 | Mitsubishi PLC·HMI 제어 로직과 실제 장비 동작을 비교해 자동 물류 설비의 장애 원인을 분석했습니다. |
-| 비전 검사 설비 유지보수 | 배터리 생산라인의 비전 검사 조건을 보정하고 장비 정렬 상태를 점검했습니다. |
-| UR 협동로봇 통합 | 바이오 자동화 장비의 UR 협동로봇 티칭과 프로그래밍을 담당하고, 시스템 셋업 및 시운전을 지원했습니다. |
+| Project | Responsibilities |
+| --- | --- |
+| PLC/HMI Troubleshooting | Compared Mitsubishi PLC/HMI control logic with actual equipment behavior to diagnose faults in automated material handling systems. |
+| Vision Inspection System Maintenance | Calibrated vision inspection settings and checked equipment alignment on a battery production line. |
+| UR Collaborative Robot Integration | Taught and programmed UR collaborative robots for biotech automation equipment and supported system setup and commissioning. |
 
-# 웹사이트 제작 기술
+# Website Technologies
 
 - HTML, CSS, JavaScript, Bootstrap
-- GitHub Pages 배포
+- Deployed on GitHub Pages
 
-# 로컬에서 열기
+# Open Locally
 
-저장소를 내려받은 뒤 `index.html`을 브라우저에서 엽니다.
+Download the repository, then open `index.html` in a browser.
